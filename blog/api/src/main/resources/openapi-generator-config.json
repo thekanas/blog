@@ -1,0 +1,15 @@
+{
+  "enumPropertyNaming": "UPPERCASE",
+  "exceptionHandler": false,
+  "interfaceOnly": true,
+  "modelMutable": true,
+  "modelNameSuffix": "Dto",
+  "requestMappingMode": "api_interface",
+  "serializableModel": true,
+  "skipDefaultInterface": true,
+  "sortParamsByRequiredFlag": false,
+  "sortModelPropertiesByRequiredFlag": false,
+  "useBeanValidation": true,
+  "useSwaggerUI": false,
+  "useTags": true
+}
