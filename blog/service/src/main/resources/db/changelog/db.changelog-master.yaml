@@ -1,0 +1,9 @@
+databaseChangeLog:
+  - include:
+      file: db/changelog/changes/001-initial-schema.sql
+  - include:
+      file: db/changelog/changes/002-audit-table.sql
+  - include:
+      file: db/changelog/changes/003-triggers.sql
+  - include:
+      file: db/changelog/changes/004-test-data.sql
